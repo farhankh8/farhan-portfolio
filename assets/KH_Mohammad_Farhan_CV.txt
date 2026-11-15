@@ -3,7 +3,7 @@
 ================================================================================
 
 Full-Stack SaaS Architect & Enterprise Data / ERP Specialist
-Bengaluru, Karnataka, India
+Mangalore, Karnataka, India
 Email: khmohammadfarhan.job@gmail.com | LinkedIn: linkedin.com/in/khmohammadfarhan
 GitHub: github.com/farhankh8 | Availability: Immediate Joiner
 Open to GCC relocation · Employer sponsorship required where applicable
@@ -141,7 +141,7 @@ DATA ANALYTICS, BI & ERP
 ================================================================================
 
 Web Development Intern                                               Feb 2026 – Apr 2026
-Persevex Education Consultancy LLP · Bengaluru (Hybrid)
+Persevex Education Consultancy LLP · Mangalore (Hybrid)
 
 - Developed and enhanced web application components using React and JavaScript.
 - Worked with Node.js and relational (MySQL) and NoSQL (MongoDB) database

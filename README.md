@@ -3,7 +3,7 @@
 Static single page portfolio for KH Mohammad Farhan, a BCA graduate (Artificial
 Intelligence, Cloud Computing and DevOps, CGPA 8.10) who builds full stack
 software, business intelligence platforms and enterprise ERP systems. Based in
-Bengaluru, open to relocation across the GCC on employer sponsorship.
+Mangalore, open to relocation across the GCC on employer sponsorship.
 
 Live at <https://farhan-portfolio-seven-opal.vercel.app>.
 
@@ -150,7 +150,7 @@ step is required for GitHub Pages, but run `npm run build` first so
 - Email: khmohammadfarhan.job@gmail.com
 - LinkedIn: [linkedin.com/in/khmohammadfarhan](https://www.linkedin.com/in/khmohammadfarhan/)
 - GitHub: [github.com/farhankh8](https://github.com/farhankh8)
-- Location: Bengaluru, Karnataka, India
+- Location: Mangalore, Karnataka, India
 - Open to GCC roles on sponsorship, and to roles outside the GCC
 
 ---
