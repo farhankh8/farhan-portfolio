@@ -15,7 +15,7 @@ Also open to roles outside the GCC
 
 Software engineer specialising in Full-Stack SaaS, Enterprise ERP (SAP S/4HANA
 Finance, GCC VAT and Indian GST) and Advanced Analytics (Power BI, DuckDB,
-Python). Built five production and development platforms covering 2,061
+Python). Built six production and development platforms covering 2,061
 automated tests, 54 DAX measures and financial workflows spanning SAP S/4HANA
 Finance, Indian GST and GCC VAT.
 
@@ -28,7 +28,7 @@ Yenepoya University, Mangalore, Karnataka, India
 CGPA: 8.10 / 10.0
 Specialization: Artificial Intelligence, Cloud Computing & DevOps
 
-Graduated with a CGPA of 8.10 / 10.0. Built five end-to-end software platforms
+Graduated with a CGPA of 8.10 / 10.0. Built six end-to-end software platforms
 during the degree, spanning Full-Stack SaaS, Data Analytics and Enterprise ERP
 systems.
 
@@ -44,7 +44,7 @@ Grade: 70.2%
    SAP Partner – EME Education | Credential ID: EME-ENR-LH_BE-68
 
 2. Power BI for Business Intelligence                              Oct 2026
-   Enertech Academy | Skills: DAX, Power Query, Data Modeling
+   Enertech Academy | Skills: DAX, Power Query, Data modelling
 
 3. Advanced Microsoft Excel                                        Sep 2026
    Enertech Academy | Skills: Pivot Tables, Financial Forecasting, Data Cleaning
@@ -79,7 +79,7 @@ SOFTWARE ENGINEERING & CLOUD
 
 DATA ANALYTICS, BI & ERP
 - Data Analytics: Python for Data Analysis, SQL, Data Cleaning, Data
-  Transformation, Data Visualization, Statistical Analysis
+  Transformation, Data visualisation, Statistical Analysis
 - Business Intelligence: Microsoft Power BI, DAX, Power Query, Star Schema,
   Dashboard Development, Analytical Reporting
 - Advanced Excel: Pivot Tables, Pivot Charts, XLOOKUP, VLOOKUP, INDEX/MATCH,
@@ -107,7 +107,7 @@ DATA ANALYTICS, BI & ERP
    GitHub: github.com/farhankh8/aerovision-360-platform
    - 54 validated DAX measures across 16 semantic tables
    - 120 interactive visuals across 5 executive dashboards
-   - 10 global carriers modeled (Emirates, Qatar, Singapore Airlines, etc.)
+   - 10 global carriers modelled (Emirates, Qatar, Singapore Airlines, etc.)
    - 609/609 unit tests passed; SHA-256 manifest governance (GOV-D-07)
 
 3. FreelanceFlow — Enterprise Freelance & Agency Management        Live
@@ -131,10 +131,18 @@ DATA ANALYTICS, BI & ERP
    NestJS, Next.js 15, TypeScript, PostgreSQL, Prisma, Ollama
    GitHub: github.com/zorvexa/fusionos
    - Multi-tenant Business Operating System / ERP SaaS
-   - Modules: Auth, Organization, Employees, Attendance, Leave, Payroll,
+   - Modules: Auth, Organisation, Employees, Attendance, Leave, Payroll,
      Finance, CRM, Projects, Documents, Assets, Analytics, Automation
-   - AI Command Center with local Ollama LLM integration
+   - AI command centre with local Ollama LLM integration
    - GitHub Actions CI/CD with Prisma validation and secret scanning
+
+6. Hospital 360 — Healthcare Analytics Platform                       Live
+   Next.js 15, React 19, TypeScript, FastAPI, Python, DuckDB
+   Live: hospital360-web.vercel.app
+   GitHub: github.com/farhankh8/hospital-360-healthcare-analytics
+   - Synthetic data only: 10 hospitals, two years, 1.58M+ records
+   - 58 analytical tables, 21 dashboard pages, 100% data quality score
+   - Generation, ETL, DuckDB modelling, FastAPI and ECharts dashboards
 
 ================================================================================
   PROFESSIONAL EXPERIENCE

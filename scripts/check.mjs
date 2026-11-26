@@ -15,6 +15,7 @@ const errors = [];
 page.on('pageerror', e => errors.push(String(e)));
 page.on('console', m => { if (m.type() === 'error') errors.push('console: ' + m.text()); });
 await page.goto(target, { waitUntil: 'networkidle' });
+await page.waitForSelector('#projectGrid > .card');
 await page.waitForTimeout(1200);
 
 check('no page errors', errors.length === 0, errors.join(' | '));

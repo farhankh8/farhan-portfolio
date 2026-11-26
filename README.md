@@ -1,7 +1,7 @@
 # KH Mohammad Farhan — Portfolio
 
 Static single page portfolio for KH Mohammad Farhan, a BCA graduate (Artificial
-Intelligence, Cloud Computing and DevOps, CGPA 8.10) who builds full stack
+Intelligence, Cloud Computing and DevOps, CGPA 8.10) who builds full-stack
 software, business intelligence platforms and enterprise ERP systems. Based in
 Mangalore, open to relocation across the GCC on employer sponsorship.
 
@@ -18,7 +18,7 @@ farhan-portfolio/
 ├── privacy.html            # What the site does with your information
 ├── style.css               # Hand maintained design system (not build output)
 ├── tailwind.css            # Generated Tailwind utilities, rebuilt by npm run build
-├── app.js                  # Interactions: reveals, mobile menu, form, copy
+├── app.js                  # Data + interactions: skills, projects, reveals, menu, form, copy
 ├── input.css               # Tailwind build entry point
 ├── tailwind.config.js      # Theme: palette, type scale, spacing, radii
 ├── postcss.config.js       # PostCSS configuration
@@ -30,6 +30,7 @@ farhan-portfolio/
 ├── og-image.png            # Social sharing image (1200x630)
 ├── og-image.svg            # Vector version of the same image
 ├── assets/
+│   ├── KH_Mohammad_Farhan_CV.pdf   # Generated from the text CV
 │   ├── KH_Mohammad_Farhan_CV.txt
 │   └── README_CV.txt
 ├── screenshots/            # Verification captures
@@ -39,7 +40,8 @@ farhan-portfolio/
     ├── verify.mjs          # Scrolls the page and captures it
     ├── capture-secondary.mjs
     ├── check.mjs           # Behaviour checks
-    └── overflow.mjs        # Reports any horizontal overflow
+    ├── overflow.mjs        # Reports any horizontal overflow
+    └── make-cv-pdf.mjs     # Regenerates the CV PDF from the text CV
 ```
 
 ---
@@ -76,9 +78,12 @@ exposed in Tailwind as `25`, `50`, `75`, `100`, `200` … `900`.
 
 **Radius.** Controls 8, cards 12, panels 16.
 
-**Motion.** One easing curve, `cubic-bezier(0.22, 1, 0.36, 1)`. Transform and
-opacity only. Every reveal fires once. Nothing loops. `prefers-reduced-motion`
-is respected throughout.
+**Motion.** One easing curve, `cubic-bezier(0.22, 1, 0.36, 1)`. Every reveal
+fires once. The single full-bleed skill marquee is the only loop: right-to-left,
+60px per second, with measured duplicate groups and a seamless `-50%` join. Two
+groups ship in the HTML so the loop works without JavaScript. The Pause/Play
+button, hover and focus pause the track. `prefers-reduced-motion` keeps the same
+loop at 30px per second; it never replaces it with a static list.
 
 **Icons.** One inline set, 24 by 24 grid, 1.5 stroke, 18px in the interface.
 No emoji anywhere in the UI.
@@ -92,9 +97,17 @@ No emoji anywhere in the UI.
 | `npm run dev` | Tailwind watch mode, rebuilds `tailwind.css` only |
 | `npm run build` | Production build, minifies `tailwind.css` only. `style.css` is never touched |
 | `npm run preview` | Local HTTP server on port 3000 |
+| `npm run cv-pdf` | Regenerate `assets/KH_Mohammad_Farhan_CV.pdf` from the text CV |
 
 `style.css` holds every component. Tailwind is used for layout utilities only,
 so the two never fight over the same property.
+
+**Content.** `PROJECTS` and `SKILLS` in `app.js` are the single sources of truth.
+The six-project count in the hero, Work heading, FAQ and metadata is computed
+from `PROJECTS`; the full matrix and every card come from the same arrays. The
+marquee ships two static groups in `index.html` for the no-JavaScript fallback,
+then `app.js` rebuilds them from `MARQUEE_ORDER` after fonts load and on resize.
+Keep both copies in the same order.
 
 ---
 

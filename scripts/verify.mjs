@@ -26,6 +26,7 @@ const browser = await chromium.launch();
 for (const width of sizes) {
   const page = await browser.newPage({ viewport: { width, height: 900 } });
   await page.goto(target, { waitUntil: 'networkidle' });
+  await page.waitForSelector('#projectGrid > .card');
   await page.waitForTimeout(1200);
 
   // Walk the page so IntersectionObserver reveals fire, then return to the top.

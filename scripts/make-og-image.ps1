@@ -56,11 +56,11 @@ $textBrush   = New-Object System.Drawing.SolidBrush $text
 $softBrush   = New-Object System.Drawing.SolidBrush $soft
 $accentBrush = New-Object System.Drawing.SolidBrush $accent
 
-$g.DrawString("PORTFOLIO $dot BENGALURU, INDIA", $mono, $dimBrush, 80, 118)
+$g.DrawString("PORTFOLIO $dot MANGALORE, INDIA", $mono, $dimBrush, 80, 118)
 $g.DrawString('KH Mohammad Farhan', $name, $textBrush, 76, 218)
-$g.DrawString('Full stack software, business intelligence', $sub, $softBrush, 80, 312)
+$g.DrawString('Full-stack software, business intelligence', $sub, $softBrush, 80, 312)
 $g.DrawString('and enterprise systems', $sub, $softBrush, 80, 348)
-$g.DrawString("5 platforms   $dot   2,061 automated tests   $dot   54 DAX measures   $dot   CGPA 8.10", $mono, $dimBrush, 80, 420)
+$g.DrawString("6 platforms   $dot   2,061 automated tests   $dot   54 DAX measures   $dot   CGPA 8.10", $mono, $dimBrush, 80, 420)
 $g.DrawString('farhan-portfolio-seven-opal.vercel.app', $mono, $accentBrush, 80, 500)
 
 # Hairline frame, drawn as fills so the geometry is unambiguous.

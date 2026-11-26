@@ -1,0 +1,321 @@
+{
+  "generatedAt": "2026-11-26T13:16:02.163Z",
+  "baseURL": "http://127.0.0.1:3101/",
+  "viewports": [
+    "1920x1080",
+    "1440x900",
+    "1024x768",
+    "768x1024",
+    "390x844"
+  ],
+  "total": 61,
+  "passed": 61,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "1920x1080 · no horizontal scroll",
+      "pass": true,
+      "detail": "scrollWidth=1920/1920, innerWidth=1920, scrollX=0"
+    },
+    {
+      "name": "1920x1080 · headline left matches container",
+      "pass": true,
+      "detail": "headline=320.0, container=320.0"
+    },
+    {
+      "name": "1920x1080 · watermark clipped by footer bottom",
+      "pass": true,
+      "detail": "watermarkBottom=1104.0, footerBottom=1080.0, overflow=hidden"
+    },
+    {
+      "name": "1920x1080 · gold dotted outline, no fill",
+      "pass": true,
+      "detail": "fill=none, stroke=rgba(217, 164, 65, 0.55), dash=1.5px, 6px"
+    },
+    {
+      "name": "1920x1080 · watermark is decorative",
+      "pass": true,
+      "detail": "pointer-events=none, user-select=none"
+    },
+    {
+      "name": "1920x1080 · muted text passes WCAG AA",
+      "pass": true,
+      "detail": "bottom=5.33:1, links=8.97:1"
+    },
+    {
+      "name": "1920x1080 · desktop 12-column grid",
+      "pass": true,
+      "detail": "tracks=12"
+    },
+    {
+      "name": "1920x1080 · column tops align with eyebrow",
+      "pass": true,
+      "detail": "eyebrow=619.5, explore=619.5, elsewhere=619.5"
+    },
+    {
+      "name": "1920x1080 · bottom bar is one row",
+      "pass": true,
+      "detail": "tracks=3"
+    },
+    {
+      "name": "1440x900 · no horizontal scroll",
+      "pass": true,
+      "detail": "scrollWidth=1440/1440, innerWidth=1440, scrollX=0"
+    },
+    {
+      "name": "1440x900 · headline left matches container",
+      "pass": true,
+      "detail": "headline=80.0, container=80.0"
+    },
+    {
+      "name": "1440x900 · watermark clipped by footer bottom",
+      "pass": true,
+      "detail": "watermarkBottom=924.3, footerBottom=900.3, overflow=hidden"
+    },
+    {
+      "name": "1440x900 · gold dotted outline, no fill",
+      "pass": true,
+      "detail": "fill=none, stroke=rgba(217, 164, 65, 0.55), dash=1.5px, 6px"
+    },
+    {
+      "name": "1440x900 · watermark is decorative",
+      "pass": true,
+      "detail": "pointer-events=none, user-select=none"
+    },
+    {
+      "name": "1440x900 · muted text passes WCAG AA",
+      "pass": true,
+      "detail": "bottom=5.33:1, links=8.97:1"
+    },
+    {
+      "name": "1440x900 · desktop 12-column grid",
+      "pass": true,
+      "detail": "tracks=12"
+    },
+    {
+      "name": "1440x900 · column tops align with eyebrow",
+      "pass": true,
+      "detail": "eyebrow=443.0, explore=443.0, elsewhere=443.0"
+    },
+    {
+      "name": "1440x900 · bottom bar is one row",
+      "pass": true,
+      "detail": "tracks=3"
+    },
+    {
+      "name": "1024x768 · no horizontal scroll",
+      "pass": true,
+      "detail": "scrollWidth=1024/1024, innerWidth=1024, scrollX=0"
+    },
+    {
+      "name": "1024x768 · headline left matches container",
+      "pass": true,
+      "detail": "headline=32.0, container=32.0"
+    },
+    {
+      "name": "1024x768 · watermark clipped by footer bottom",
+      "pass": true,
+      "detail": "watermarkBottom=792.2, footerBottom=768.2, overflow=hidden"
+    },
+    {
+      "name": "1024x768 · gold dotted outline, no fill",
+      "pass": true,
+      "detail": "fill=none, stroke=rgba(217, 164, 65, 0.55), dash=1.5px, 6px"
+    },
+    {
+      "name": "1024x768 · watermark is decorative",
+      "pass": true,
+      "detail": "pointer-events=none, user-select=none"
+    },
+    {
+      "name": "1024x768 · muted text passes WCAG AA",
+      "pass": true,
+      "detail": "bottom=5.33:1, links=8.97:1"
+    },
+    {
+      "name": "1024x768 · desktop 12-column grid",
+      "pass": true,
+      "detail": "tracks=12"
+    },
+    {
+      "name": "1024x768 · column tops align with eyebrow",
+      "pass": true,
+      "detail": "eyebrow=361.3, explore=361.3, elsewhere=361.3"
+    },
+    {
+      "name": "1024x768 · bottom bar is one row",
+      "pass": true,
+      "detail": "tracks=3"
+    },
+    {
+      "name": "768x1024 · no horizontal scroll",
+      "pass": true,
+      "detail": "scrollWidth=768/768, innerWidth=768, scrollX=0"
+    },
+    {
+      "name": "768x1024 · headline left matches container",
+      "pass": true,
+      "detail": "headline=24.0, container=24.0"
+    },
+    {
+      "name": "768x1024 · watermark clipped by footer bottom",
+      "pass": true,
+      "detail": "watermarkBottom=1048.3, footerBottom=1024.3, overflow=hidden"
+    },
+    {
+      "name": "768x1024 · gold dotted outline, no fill",
+      "pass": true,
+      "detail": "fill=none, stroke=rgba(217, 164, 65, 0.55), dash=1.5px, 6px"
+    },
+    {
+      "name": "768x1024 · watermark is decorative",
+      "pass": true,
+      "detail": "pointer-events=none, user-select=none"
+    },
+    {
+      "name": "768x1024 · muted text passes WCAG AA",
+      "pass": true,
+      "detail": "bottom=5.33:1, links=8.97:1"
+    },
+    {
+      "name": "768x1024 · tablet two-column links",
+      "pass": true,
+      "detail": "tracks=2, exploreLeft=24.0, elsewhereLeft=396.0"
+    },
+    {
+      "name": "390x844 · no horizontal scroll",
+      "pass": true,
+      "detail": "scrollWidth=390/390, innerWidth=390, scrollX=0"
+    },
+    {
+      "name": "390x844 · headline left matches container",
+      "pass": true,
+      "detail": "headline=20.0, container=20.0"
+    },
+    {
+      "name": "390x844 · watermark clipped by footer bottom",
+      "pass": true,
+      "detail": "watermarkBottom=857.6, footerBottom=843.6, overflow=hidden"
+    },
+    {
+      "name": "390x844 · gold dotted outline, no fill",
+      "pass": true,
+      "detail": "fill=none, stroke=rgba(217, 164, 65, 0.55), dash=1.5px, 6px"
+    },
+    {
+      "name": "390x844 · watermark is decorative",
+      "pass": true,
+      "detail": "pointer-events=none, user-select=none"
+    },
+    {
+      "name": "390x844 · muted text passes WCAG AA",
+      "pass": true,
+      "detail": "bottom=5.33:1, links=8.97:1"
+    },
+    {
+      "name": "390x844 · mobile single column",
+      "pass": true,
+      "detail": "gridTracks=1, bottomTracks=1"
+    },
+    {
+      "name": "390x844 · headline at most 3 lines",
+      "pass": true,
+      "detail": "lines=2"
+    },
+    {
+      "name": "390x844 · 44px tap targets",
+      "pass": true,
+      "detail": "minHeight=44.0"
+    },
+    {
+      "name": "Anchor scrolling is smooth",
+      "pass": true,
+      "detail": "scroll-behavior=smooth"
+    },
+    {
+      "name": "Explore #top scrolls to #top",
+      "pass": true,
+      "detail": "hash=#top, targetTop=0.0, scrollY=0"
+    },
+    {
+      "name": "Explore #work scrolls to #work",
+      "pass": true,
+      "detail": "hash=#work, targetTop=184.0, scrollY=2411"
+    },
+    {
+      "name": "Explore #capabilities scrolls to #capabilities",
+      "pass": true,
+      "detail": "hash=#capabilities, targetTop=184.2, scrollY=613"
+    },
+    {
+      "name": "Explore #pipeline scrolls to #pipeline",
+      "pass": true,
+      "detail": "hash=#pipeline, targetTop=184.0, scrollY=6562"
+    },
+    {
+      "name": "Explore #credentials scrolls to #credentials",
+      "pass": true,
+      "detail": "hash=#credentials, targetTop=184.0, scrollY=8481"
+    },
+    {
+      "name": "Explore #faq scrolls to #faq",
+      "pass": true,
+      "detail": "hash=#faq, targetTop=184.0, scrollY=11249"
+    },
+    {
+      "name": "Explore #contact scrolls to #contact",
+      "pass": true,
+      "detail": "hash=#contact, targetTop=184.0, scrollY=12170"
+    },
+    {
+      "name": "Elsewhere mailto:khmohammadfarhan.job@gmail.com",
+      "pass": true,
+      "detail": "text=\"khmohammadfarhan.job@gmail.com\", target=\"\", rel=\"\""
+    },
+    {
+      "name": "Elsewhere https://github.com/farhankh8",
+      "pass": true,
+      "detail": "text=\"GitHub ↗\", target=\"_blank\", rel=\"noopener noreferrer\""
+    },
+    {
+      "name": "Elsewhere https://www.linkedin.com/in/khmohammadfarhan/",
+      "pass": true,
+      "detail": "text=\"LinkedIn ↗\", target=\"_blank\", rel=\"noopener noreferrer\""
+    },
+    {
+      "name": "Elsewhere /assets/KH_Mohammad_Farhan_CV.pdf",
+      "pass": true,
+      "detail": "text=\"Download CV (PDF) ↗\", target=\"_blank\", rel=\"noopener noreferrer\""
+    },
+    {
+      "name": "CV PDF URL resolves",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "Privacy link resolves",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "Keyboard focus ring is 2px amber at 3px offset",
+      "pass": true,
+      "detail": "visible=true, width=2px, color=rgb(217, 164, 65), offset=3px"
+    },
+    {
+      "name": "↗ arrow shifts 2px up and right on hover",
+      "pass": true,
+      "detail": "before=none, after=matrix(1, 0, 0, 1, 2, -2)"
+    },
+    {
+      "name": "Scroll reveal uses 80ms stagger",
+      "pass": true,
+      "detail": "delays=0s, 0.08s, 0.16s"
+    },
+    {
+      "name": "How I work uses four numbered amber-rail cards",
+      "pass": true,
+      "detail": "01 Product thinking | 02 Data first | 03 Business context | 04 Continuous development"
+    }
+  ]
+}

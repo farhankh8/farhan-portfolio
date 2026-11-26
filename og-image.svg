@@ -14,14 +14,14 @@
   <!-- Accent rule -->
   <rect x="80" y="176" width="56" height="4" fill="#d9a441"/>
 
-  <text x="80" y="138" font-family="Consolas, 'Geist Mono', monospace" font-size="19" fill="#7c8698">PORTFOLIO · BENGALURU, INDIA</text>
+  <text x="80" y="138" font-family="Consolas, 'Geist Mono', monospace" font-size="19" fill="#7c8698">PORTFOLIO · MANGALORE, INDIA</text>
 
   <text x="76" y="282" font-family="'Segoe UI', 'Geist', sans-serif" font-size="62" font-weight="700" fill="#eef1f6">KH Mohammad Farhan</text>
 
-  <text x="80" y="340" font-family="'Segoe UI', 'Geist', sans-serif" font-size="27" fill="#a8b0bf">Full stack software, business intelligence</text>
+  <text x="80" y="340" font-family="'Segoe UI', 'Geist', sans-serif" font-size="27" fill="#a8b0bf">Full-stack software, business intelligence</text>
   <text x="80" y="376" font-family="'Segoe UI', 'Geist', sans-serif" font-size="27" fill="#a8b0bf">and enterprise systems</text>
 
-  <text x="80" y="440" font-family="Consolas, 'Geist Mono', monospace" font-size="19" fill="#7c8698">5 platforms   ·   2,061 automated tests   ·   54 DAX measures   ·   CGPA 8.10</text>
+  <text x="80" y="440" font-family="Consolas, 'Geist Mono', monospace" font-size="19" fill="#7c8698">6 platforms   ·   2,061 automated tests   ·   54 DAX measures   ·   CGPA 8.10</text>
 
   <text x="80" y="520" font-family="Consolas, 'Geist Mono', monospace" font-size="19" fill="#d9a441">farhan-portfolio-seven-opal.vercel.app</text>
 
